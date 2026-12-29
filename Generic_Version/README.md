@@ -15,8 +15,8 @@ This README does not specify an exact Clinica version. Compatibility with the la
 We suggest to use an isolated Conda environment to avoid conflicts with previous versions of libraries 
 already installed in your computer.
 
-# Clone this repository, install Jupyter notebook and launch the notebook
-One you have installed the right version of Clinica (in order to reproduce these experiments). You can run the notebook presented in this folder.
+# Clone this repository and open the historical notebook
+The commands below assume that Clinica and Jupyter Notebook are already installed in the selected environment. They do not install Jupyter Notebook or establish a compatible software version.
 
 ```bash
 conda activate MY_CLINICA_env
