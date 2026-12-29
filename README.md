@@ -1,6 +1,6 @@
 This repository contains a software framework for **reproducible machine learning experiments on automatic classification of Alzheimer's disease (AD)** using multimodal MRI and PET data from three publicly available datasets [ADNI](http://adni.loni.usc.edu/), [AIBL](https://aibl.csiro.au/research/neuroimaging/), [OASIS](http://www.oasis-brains.org/). It is developed by the [ARAMIS Lab](http://www.aramislab.fr).
 
-In the directory [Generic Version](Generic_Version), there are examples of data conversion, preprocessing and classification tasks, that show how to use the different features of [Clinica software](http://www.clinica.run). This code relies on the latest released version of Clinica.
+In the directory [Generic Version](Generic_Version), there are examples of data conversion, preprocessing and classification tasks, that show how to use the different features of [Clinica software](http://www.clinica.run). These examples depend on Clinica; this repository does not establish compatibility with current Clinica releases.
 
 If you are interested in accessing the repositories containing the code of the experiments and results of our papers that use Clinica, please change to the branch of the corresponding paper:
 
