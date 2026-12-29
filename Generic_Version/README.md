@@ -7,8 +7,10 @@ We assume that you have installed all the dependencies of [Clinica software plat
 and downloaded the ADNI original data.
 
 
-# Ensure that you have installed the latest released version of Clinica
+# Clinica version compatibility
 Please follow carefully the steps for the installation of Clinica, present in the documentation available at: https://github.com/aramis-lab/AD-ML/wiki
+
+This README does not specify an exact Clinica version. Compatibility with the latest release and reproduction of the historical software environment are unverified.
 
 We suggest to use an isolated Conda environment to avoid conflicts with previous versions of libraries 
 already installed in your computer.
