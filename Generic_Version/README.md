@@ -21,6 +21,7 @@ One you have installed the right version of Clinica (in order to reproduce these
 ```bash
 conda activate MY_CLINICA_env
 git clone https://github.com/aramis-lab/AD-ML.git
+cd AD-ML
 git checkout master
 cd Generic_Version
 jupyter notebook Experiments.ipynb
